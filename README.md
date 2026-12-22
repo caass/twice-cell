@@ -1,3 +1,6 @@
+> **This repository has moved to Codeberg: <https://codeberg.org/caass/twice-cell>.**
+> This GitHub copy is archived and read-only. Please file issues and pull requests on Codeberg.
+
 # twice-cell
 
 It's like `once-cell`, except you set the value twice.
